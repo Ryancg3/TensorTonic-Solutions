@@ -9,6 +9,6 @@ def eigendecompose(A: list) -> dict:
     order = np.argsort(-eig_val)
     return {
         "eigenvalues": eig_val[order],
-        "eigenvectors": eig_vec[order]
+        "eigenvectors": eig_vec[order] 
     }
     
